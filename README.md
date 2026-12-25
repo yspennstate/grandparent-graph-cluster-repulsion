@@ -1,5 +1,7 @@
 # Finite touching sets between percolation clusters on grandparent graphs
 
+Zenodo: [doi:10.5281/zenodo.24192743](https://doi.org/10.5281/zenodo.24192743) (all versions).
+
 Yitzchak Shmalo
 
 A transitive graph exhibits cluster repulsion at p if, almost surely, any two distinct clusters of Bernoulli bond
