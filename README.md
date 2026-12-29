@@ -15,7 +15,7 @@ in p. The sprinkling argument of Haggstrom, Peres and Schonmann then gives the t
 
 ## Contents
 
-- `paper/main.tex`, `paper/main.pdf`: the paper.
+- `paper/main.tex`, [`paper/main.pdf`](paper/main.pdf) ([Zenodo version](https://doi.org/10.5281/zenodo.24294942)): the paper.
 - `code/check_proof.py`: exact enumeration in rational arithmetic of the cone recursion, the replacement of attached
   cones by single edges, and the edge-boundary lemma, for b = 2, 3, 4; writes `data/proof_checks.json`.
 - `code/simulate.py`: percolation on finite binary descendant cones of depths 10, 12 and 14, counting edges between
